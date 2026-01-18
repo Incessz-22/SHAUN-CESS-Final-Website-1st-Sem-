@@ -1,0 +1,426 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  background-color: #c6a76d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(0,0,0,0.35),
+      rgba(0,0,0,0.35)
+    ),
+    url("https://kahibalo.com/wp-content/uploads/2024/02/boodle-fight-kamayan-philippines-kahibalo-foundation-1536x970.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+  background-color: #ffdea8;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  line-height: 1;
+}
+
+.logo .small {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.logo .big {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #452107;
+  font-size: 18px;
+  transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.6;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 24px;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .hero-text {
+    bottom: 80px;
+    width: 95%;
+  }
+  .featured-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .featured-image {
+    display: none;
+  }
+  .featured {
+    padding: 60px 20px;
+  }
+  .featured-text {
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-text {
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+  .hero-text {
+    bottom: 60px;
+    width: 100%;
+  }
+  .featured {
+    padding: 40px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-text h2 {
+    font-size: 1rem;
+    letter-spacing: 0.05rem;
+  }
+  .featured-text {
+    margin: 0 20px;
+  }
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 90%;
+  max-width: 100%;
+  padding: 0 20px;
+}
+
+.hero-text h1 {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  line-height: 1.6;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(95, 13, 13, 0.8);
+}
+
+.featured-text h2 {
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  letter-spacing: 0.1rem;
+}
+
+.featured-text p {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+.onclick-button {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+}
+
+.featured {
+  background-color: #f3e5cf;
+  padding: 80px 70px;
+  position: relative;
+}
+
+.featured-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+.featured {
+  position: relative;  
+  background-color: #f3e5cf;
+  padding: 80px 70px;
+  overflow: hidden;
+}
+
+.recipe-header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+}
+
+.recipe-header h1 {
+  font-size: 2rem;
+  color: #5b1f0f;
+  margin: 0;
+}
+
+
+.featured-text {
+  max-width: 500px;
+}
+
+.featured-text h2 {
+  font-size: clamp(2rem, 8vw, 96px);
+  font-weight: 800;
+  color: #5b1f0f;
+  letter-spacing: 2px;
+}
+
+.featured-text p {
+  font-size: clamp(1rem, 3vw, 20px);
+  line-height: 1.6;
+  margin: 25px 0 40px;
+  color: #2e2e2e;
+}
+
+.recipe-btn {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 50px;
+  background-color: #d6b283;
+  color: #000;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.recipe-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
+.featured-image {
+  position: relative;
+}
+
+.featured-image img {
+  width: 420px;
+  border-radius: 6px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+
+.play-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 26px;
+  background: black;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.play-icon:hover {
+  background: #333;
+}
+
+#about {
+  background-color: #f3e5cf;
+  padding: 80px 70px;
+  text-align: center;
+}
+
+.sidebar {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background: #6b3e26;
+  padding-top: 60px;
+  transition: 0.3s;
+  z-index: 1100;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar a {
+  display: block;
+  color: #fff;
+  padding: 15px 20px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #8a4f33;
+}
+
+  
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+    .title {
+        font-size: 36px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+@media (max-width: 480px) {
+  .recipes {
+    grid-template-columns: 1fr;
+  }
+  
+}
+
+.recipe-slider {
+  display: flex;
+  overflow: hidden;
+}
+
+.recipe {
+  min-width: 100%;
+  transition: transform 0.6s ease;
+  display: none;
+}
+
+.recipe.active {
+  display: block;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  font-size: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.left { left: 30px; }
+.arrow.right { right: 30px; }
+
+
+.about-section {
+    background: url("food-bg.jpg") center/cover no-repeat;
+    min-height: 80vh;
+}
+
+.overlay {
+    background-color: rgba(0,0,0,0.55);
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+}
+
+.title {
+    font-size: 48px;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    background: #c49a6c;
+    color: black;
+    display: inline-block;
+    padding: 10px 40px;
+    margin: 20px 0 40px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #f3dfc4;
+    color: black;
+    width: 300px;
+    padding: 25px;
+    border-radius: 20px;
+    border: 3px dashed black;
+    line-height: 1.6;
+}
+
+.footer, #contact {
+    background: #6b4f36;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer-left,
+.footer-right {
+    max-width: 500px;
+}
+
+.footer-right p {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 36px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px; 
+}
